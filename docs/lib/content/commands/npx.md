@@ -1,4 +1,4 @@
----
+-npx create-replicate--
 title: npx
 section: 1
 description: Run a command from a local or remote npm package
